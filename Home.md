@@ -96,13 +96,14 @@ Firebase(Cloud Fire Store)
 **todo：全ユーザーのTODOリスト**
 
 - ID：各TODOにおける一位のID
-    {
-    - nice (int)：いいね数
-    - done (bool)：達成したかどうか(true：達成, false：未達成)
-    - detail (string)：TODOの内容
-    - timestamp (date)：登録された時間
-    - running-days (int) ： -1 → 非継続 / 0以上 → 継続している(継続日数)
-    }
+    - Task ID (int)
+      {
+      - nice (int)：いいね数
+      - done (bool)：達成したかどうか(true：達成, false：未達成)
+      - detail (string)：TODOの内容
+      - timestamp (date)：登録された時間
+      - running-days (int) ： -1 → 非継続 / 0以上 → 継続している(継続日数)
+      }
     
 
 **trophies：取得できるトロフィー一覧**
